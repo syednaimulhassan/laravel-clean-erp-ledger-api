@@ -1,0 +1,26 @@
+{
+    "name": "syednaimulhassan/laravel-clean-erp-ledger-api",
+    "type": "project",
+    "description": "Clean Architecture Laravel REST API reference for Multi-Tenant Inventory & Double-Entry Accounting Ledger.",
+    "keywords": ["laravel", "erp", "accounting", "double-entry", "inventory", "clean-architecture", "solid"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
