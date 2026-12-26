@@ -1,5 +1,6 @@
 # Laravel Clean ERP & Double-Entry Ledger API
 
+[![PHP Lint CI](https://github.com/syednaimulhassan/laravel-clean-erp-ledger-api/actions/workflows/ci.yml/badge.svg)](https://github.com/syednaimulhassan/laravel-clean-erp-ledger-api/actions/workflows/ci.yml)
 [![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)
 [![Architecture](https://img.shields.io/badge/Architecture-Clean%20%2F%20SOLID-0F766E)](#architecture)
